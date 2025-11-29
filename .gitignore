@@ -1,0 +1,162 @@
+# ===========================
+# PYTHON / PROJECT BASICS
+# ===========================
+
+__pycache__/
+*.py[cod]
+*.$py.class
+*.pyo
+*.pyd
+*.pdb
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+
+# Python egg and build files
+*.egg-info/
+*.egg
+dist/
+build/
+pip-wheel-metadata/
+*.whl
+
+
+# ===========================
+# EDITOR / IDE FILES
+# ===========================
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+
+# VSCode (in case you use it later)
+.vscode/
+.history/
+.code-workspace
+
+
+# ===========================
+# ENVIRONMENT AND SECRETS
+# ===========================
+
+# Environment variables
+.env
+*.env.*
+
+# API keys, tokens
+secret_*.txt
+
+
+# ===========================
+# LOGS, CACHE & RUN FILES
+# ===========================
+
+logs/
+*.log
+*.out
+*.err
+*.pid
+
+# Python cache
+.cache/
+.pytest_cache/
+.tox/
+.mypy_cache/
+coverage.xml
+htmlcov/
+
+# Streamlit cache
+.streamlit/
+
+# Uvicorn / FastAPI temp
+*.db
+*.sqlite3
+
+
+# ===========================
+# PROJECT SPECIFIC FOLDERS
+# ===========================
+
+# ChromaDB Vector Store
+vectorstore/
+chroma/
+chroma_db/
+index/
+
+# GitHub cloned repos
+data/github_repos/
+
+# Processed temp data
+data/tmp/
+data/cache/
+data/processed/
+
+# Auto-ingest outputs
+ingest_output/
+embeddings_cache/
+
+# Upload directories
+uploads/
+downloads/
+
+
+# ===========================
+# FRONTEND ASSETS
+# ===========================
+
+# Streamlit / NodeJS
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+
+# ===========================
+# OS / SYSTEM FILES
+# ===========================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+*.swp
+*.swo
+
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+
+# ===========================
+# DOCKER (If you add later)
+# ===========================
+
+docker-data/
+docker-cache/
+*.pid
+
+
+# ===========================
+# MISC
+# ===========================
+
+tmp/
+temp/
+*.tmp
+*.bak
+*.old
+*.orig
+*.save
+
+# Jupyter (if you use notebooks)
+.ipynb_checkpoints/

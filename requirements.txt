@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+streamlit
+chromadb
+python-dotenv
+pydantic
+pydantic-settings
+sentence-transformers
+transformers
+accelerate
+torch
+requests
+gitpython
+langchain-text-splitters
+tqdm

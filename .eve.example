@@ -1,0 +1,6 @@
+OPENAI_API_KEY=your_openai_api_key_here
+EMBEDDING_MODEL=text-embedding-3-small
+CHAT_MODEL=gpt-4.1-mini
+BACKEND_URL=http://127.0.0.1:8000
+LLM_MODEL=Qwen/Qwen2.5-Coder-1.5B
+CHROMA_DIR=vectorstore
